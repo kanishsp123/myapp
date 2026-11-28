@@ -1,0 +1,19 @@
+services:
+  messops-agent:
+    build: .
+    container_name: messops-agent
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DATABASE_PATH=/app/data/messops.db
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - JWT_SECRET=${JWT_SECRET:-}
+      - APP_URL=${APP_URL:-http://localhost:3000}
+    volumes:
+      - messops_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  messops_data:

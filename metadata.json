@@ -1,0 +1,6 @@
+{
+  "name": "MessOps Agent",
+  "description": "AI-powered complaint triage and food-quality monitoring system for a college mess with Gemini function calling, semantic RAG, role-based access control, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
